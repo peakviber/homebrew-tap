@@ -5,7 +5,7 @@ cask "telemic" do
   url "https://github.com/peakviber/telemic/releases/download/v#{version}/Telemic-#{version}.dmg"
   name "Telemic"
   desc "Virtual microphone that streams audio from another computer"
-  homepage "https://github.com/peakviber/telemic"
+  homepage "https://telemic.app/"
 
   livecheck do
     url :url
