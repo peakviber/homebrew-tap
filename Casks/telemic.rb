@@ -1,6 +1,6 @@
 cask "telemic" do
-  version "0.7.2"
-  sha256 "56828001e5c3b85f568fad39fd87d7bbda191956ea041317ad4c9c7db8db6922"
+  version "0.8.0"
+  sha256 "e60e69e109d94a45e20fe60966a0b61ca22065ddf90271ded01be673186a85e8"
 
   url "https://github.com/peakviber/telemic/releases/download/v#{version}/Telemic-#{version}.dmg"
   name "Telemic"
@@ -13,7 +13,7 @@ cask "telemic" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: ">= :tahoe"
 
   app "Telemic.app"
 
