@@ -1,6 +1,6 @@
 cask "telemic" do
-  version "0.8.0"
-  sha256 "e60e69e109d94a45e20fe60966a0b61ca22065ddf90271ded01be673186a85e8"
+  version "0.8.1"
+  sha256 "45dae8f06f53b6b307409de6362285bb3efb0e6f97325dcc400b48ecbf629eaf"
 
   url "https://github.com/peakviber/telemic/releases/download/v#{version}/Telemic-#{version}.dmg"
   name "Telemic"
